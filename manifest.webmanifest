@@ -1,0 +1,16 @@
+{
+  "name": "ЕГЭ русский",
+  "short_name": "ЕГЭ русский",
+  "description": "Правила и практика к заданиям 16–18 ЕГЭ по русскому языку",
+  "lang": "ru",
+  "start_url": "./tasks",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f9f6",
+  "theme_color": "#f7f9f6",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
